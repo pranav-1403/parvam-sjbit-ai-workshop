@@ -1,0 +1,5 @@
+city,temp,humidity,rain(in mm),average-rainfall(%)
+Bengaluru,35.3,45,12, 20
+Tumakuru,32.6,34,26, 23.5
+Raichur,37.5,53,10, 15.3
+Udupi,36.3,58,34, 26
